@@ -1,6 +1,6 @@
 # How the tool works in general
 
-In the main scenario, the tool performs a series of checks and preparation actions prior to the conversion. It then proceeds to execute the conversion itself and performs post-actions afterwards. This entire process can be divided into a set of small components. These components are described using an abstract [Action](https://github.com/plesk/centos2alma/blob/5356f954e5dd7ecef6d113a66ec9dc75531ee0ff/actions/action.py#LL14C13-L14C14) class. The actions are aggregated within an [ActionFlow](https://github.com/plesk/centos2alma/blob/5356f954e5dd7ecef6d113a66ec9dc75531ee0ff/actions/action.py#L73), which iterates through them and executes them one by one. Details about actions could be found in [[actions|the related article]].
+In the main scenario, the tool performs a series of checks and preparation actions prior to the conversion. It then proceeds to execute the conversion itself and performs post-actions afterwards. This entire process can be divided into a set of small components. These components are described using an abstract [Action](https://github.com/plesk/centos2alma/blob/5356f954e5dd7ecef6d113a66ec9dc75531ee0ff/actions/action.py#LL14C13-L14C14) class. The actions are aggregated within an [ActionFlow](https://github.com/plesk/centos2alma/blob/5356f954e5dd7ecef6d113a66ec9dc75531ee0ff/actions/action.py#L73), which iterates through them and executes them one by one. Details about actions could be found in [[the related article|actions]].
 
 
 ## Stages
